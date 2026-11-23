@@ -16,6 +16,8 @@ for (const route of routes) {
   }
   if (/<form\b|http-equiv="refresh"|window\.location\s*=/.test(html)) throw new Error(`Unexpected form or redirect in ${route}`);
   if (!html.includes('independent information service')) throw new Error(`Missing independent identity in ${route}`);
+  const tagLoads = html.match(/src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-M5L45LNT"/g) || [];
+  if (tagLoads.length !== 1) throw new Error(`Expected one owner-supplied Google tag: ${route}`);
 }
 await fs.access(path.join(root,'assets/site.js'));
 await fs.access(path.join(root,'assets/site.css'));

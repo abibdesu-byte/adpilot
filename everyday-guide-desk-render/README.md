@@ -10,7 +10,7 @@ All call buttons use `tel:+15755776846`. A visitor initiates dialing with a clic
 
 The pages offer general information and explain service limitations. Optional life insurance introductions are disclosed separately, with permission required before a transfer. Existing insurance does not exclude an interested caller.
 
-No third-party analytics, ad pixels, external fonts, storage, or cookies are installed by the application. `egd:call-click` is an in-memory custom DOM event only. A tap is not a connected-call conversion. Configure real call reporting and appropriate privacy notices before advertising.
+Google Tag Manager container `GTM-M5L45LNT` loads on all five pages using the owner-supplied current Google tag snippet. The privacy page describes this installation. Published container tags determine additional measurement behavior. Telephone clicks emit both the existing `egd:call-click` DOM event and a `help_desk_call_click` data-layer event with topic, placement and action only. A tap is not a connected call or an insurance transfer. No Google Ads conversion ID, label, forwarding-number replacement, or transfer outcome tag was supplied or configured in this website change. Configure, publish and verify those separately in Google Tag Manager/Google Ads.
 
 Before campaign launch: supply/verify the actual legal operator and contact disclosures, confirm operating days and whether EST means fixed UTC-5 or U.S. Eastern time with daylight saving, confirm the desk can deliver the advertised information, review any help-service fees and referral compensation disclosures, and assess Google Ads government-document rules for the name-change campaign. The website does not claim ad approval.
 
