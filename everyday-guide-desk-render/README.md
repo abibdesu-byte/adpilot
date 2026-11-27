@@ -18,3 +18,6 @@ Render: create a Static Site, deploy the dedicated source branch, use `node ever
 
 
 Privacy policy: `privacy-content.html` is the source for `/privacy/`. Updated November 27, 2026 for advertising lead forms, requested callbacks, separate permission for life insurance follow-up, and authorized sharing with Apex Legacy. This change does not add a website form, alter an ad-hosted form, or configure a CRM. Form-level contact choices must match the purposes and recipients described in the policy.
+
+
+Desk hours: the owner confirmed 11 AM–8 PM U.S. Eastern local time, following America/New_York through daylight saving time. `hours-component.mjs` and `public/assets/desk-hours.js` show equivalents for all populated U.S. time zones, with separate Arizona, Hawaii/Aleutian and territory rows. The browser updates conversions using Intl time-zone data and defaults to the visitor's U.S. zone when recognized, without geolocation requests or saved preferences. Non-U.S. browser zones default to Eastern. Guam/Saipan show a next-day label. Static fallback rows show their generation date. Operating days remain unspecified. Sources: https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs and https://www.transportation.gov/regulations/daylight-saving-time . Run `node --test everyday-guide-desk-render/test-desk-hours.mjs`.
