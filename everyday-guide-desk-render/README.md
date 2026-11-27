@@ -15,3 +15,6 @@ Google Tag Manager container `GTM-M5L45LNT` loads on all five pages using the ow
 Before campaign launch: supply/verify the actual legal operator and contact disclosures, confirm operating days and whether EST means fixed UTC-5 or U.S. Eastern time with daylight saving, confirm the desk can deliver the advertised information, review any help-service fees and referral compensation disclosures, and assess Google Ads government-document rules for the name-change campaign. The website does not claim ad approval.
 
 Render: create a Static Site, deploy the dedicated source branch, use `node everyday-guide-desk-render/check.mjs` as the build command and `everyday-guide-desk-render/public` as the publish directory. Static hosting has no instance fee; workspace bandwidth/build allowances still apply.
+
+
+Privacy policy: `privacy-content.html` is the source for `/privacy/`. Updated November 27, 2026 for advertising lead forms, requested callbacks, separate permission for life insurance follow-up, and authorized sharing with Apex Legacy. This change does not add a website form, alter an ad-hosted form, or configure a CRM. Form-level contact choices must match the purposes and recipients described in the policy.
